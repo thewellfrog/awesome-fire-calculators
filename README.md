@@ -63,6 +63,7 @@ Coast FIRE = the point where you've saved enough that compound growth alone will
 
 Barista FIRE = semi-retirement with part-time income covering some expenses, reducing the portfolio needed.
 
+- [FI Plan Lab Barista FIRE Calculator](https://www.fiplanlab.com/barista-fire-calculator) - Compares portfolio targets with and without part-time income.
 - [UngrindFi Barista FIRE Calculator](https://ungrindfi.com/tools/barista-fire-calculator) - Shows the "gap" between expenses and side income that your portfolio must cover.
 - [Money Flamingo Barista FIRE](https://www.moneyflamingo.com/barista-fire/) - Includes the "Flamingo FI" variant concept.
 - [WalletBurst Barista FIRE](https://walletburst.com/tools/barista-fire-calc/) - Visual gap analysis.
